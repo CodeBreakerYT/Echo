@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- orbit ring -->
+    <path android:strokeColor="#664DE8FF" android:strokeWidth="1.2" android:pathData="M54,54m-27,0a27,27 0,1 1,54 0a27,27 0,1 1,-54 0" />
+    <!-- E -->
+    <path android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M45,40 L33,40 L33,66 L45,66 M33,53 L43,53">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="33" android:startY="40" android:endX="45" android:endY="66">
+                <item android:offset="0" android:color="#FFB388FF" /><item android:offset="1" android:color="#FF4DE8FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- S -->
+    <path android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M73,43 C70,38 57,38 57,46 C57,54 74,52 74,60 C74,68 60,68 57,63">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="57" android:startY="38" android:endX="74" android:endY="68">
+                <item android:offset="0" android:color="#FF4DE8FF" /><item android:offset="1" android:color="#FFFF7EB6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- music note -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M50,76m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.2" android:strokeLineCap="round" android:pathData="M53,76 L53,68 L58,70" />
+</vector>
